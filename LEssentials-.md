@@ -1,5 +1,3 @@
-### **LEssentials+**
-
 ## **German**
 
 **Wie bekommt man LEssentials+**
