@@ -10,6 +10,6 @@ Du musst mich über Discord anschreiben.
 
 You need to contact me over Discord.
 
-**Discord**
+## **Discord**
 
 Dev_LEMCraft#7714
