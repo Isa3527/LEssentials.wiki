@@ -2,7 +2,7 @@
 
 ## **German**
 
-# **Wie bekommt man LEssentials+*
+# **Wie bekommt man LEssentials+**
 
 Du musst mich über Discord anschreiben.
 
