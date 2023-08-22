@@ -1,4 +1,4 @@
-### **63 Total Commands**
+### **74 Total Commands**
    gamemode
    fly
    tp
