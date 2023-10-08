@@ -148,3 +148,5 @@
    changelanguage
 
    cl
+
+   jail (Premium only)
