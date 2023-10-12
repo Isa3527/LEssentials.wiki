@@ -1,4 +1,4 @@
-### **77 Total Commands**
+### **78 Total Commands**
    gamemode
 
    fly
@@ -152,5 +152,7 @@
    jail (Premium only)
 
    setjail (Premium only)
+
+   unjail (Premium only)
 
    gamble (Premium only)
