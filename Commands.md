@@ -1,4 +1,4 @@
-### **78 Total Commands**
+### **82 Total Commands**
    gamemode
 
    fly
@@ -156,3 +156,11 @@
    unjail (Premium only)
 
    gamble (Premium only)
+
+   gmc (Premium only)
+
+   gms (Premium only)
+
+   gmsp (Premium only)
+
+   gma (Premium only)
