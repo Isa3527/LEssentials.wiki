@@ -39,7 +39,7 @@
 
    gm
 
-   status
+   status (admin command not for regular players)
 
    bank
 
