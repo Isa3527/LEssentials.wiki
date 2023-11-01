@@ -164,3 +164,5 @@
    gmsp (Premium only)
 
    gma (Premium only)
+
+   setspawn (Premium only)
