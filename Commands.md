@@ -1,4 +1,4 @@
-### **82 Total Commands**
+### **84 Total Commands**
    gamemode
 
    fly
@@ -166,3 +166,5 @@
    gma (Premium only)
 
    setspawn (Premium only)
+
+   spawn (Premium only)
