@@ -31,9 +31,9 @@
 
    sudo
 
-   money
+   money (Premium only)
 
-   setmoney
+   setmoney (Premium only)
 
    pay
 
@@ -99,13 +99,13 @@
 
    warps
 
-   mute
+   mute (Premium only)
 
-   unmute
+   unmute (Premium only)
 
-   ban
+   ban (Premium only)
 
-   unban
+   unban (Premium only)
 
    maintenance
 
@@ -137,7 +137,7 @@
 
    am
 
-   ai
+   ai (GPT Key required)
 
    sell
 
@@ -149,24 +149,24 @@
 
    cl
 
-   jail (Premium only)
+   jail
 
-   setjail (Premium only)
+   setjail
 
-   unjail (Premium only)
+   unjail
 
-   gamble (Premium only)
+   gamble (Predict a number between 1 to 20)
 
-   gmc (Premium only)
+   gmc
 
-   gms (Premium only)
+   gms
 
-   gmsp (Premium only)
+   gmsp
 
-   gma (Premium only)
+   gma
 
-   setspawn (Premium only)
+   setspawn
 
-   home (Premium only) (Homelimit 3)
+   home (Homelimit 3)
 
-   sethome (Premium only)
+   sethome
