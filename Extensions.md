@@ -8,4 +8,4 @@ https://www.spigotmc.org/resources/firma.108034/
 
 Chest Shop System Plugin
 
-*comming soon*
+https://www.spigotmc.org/resources/shopsystem.113053/
