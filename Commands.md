@@ -167,6 +167,6 @@
 
    setspawn
 
-   home (Homelimit 3)
+   home (Homelimit 3) *Work in progress*
 
-   sethome
+   sethome *Work in progress*
