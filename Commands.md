@@ -31,11 +31,11 @@
 
    sudo
 
-   money (Premium only)
+   money (Premium only or Vault)
 
    setmoney (Premium only)
 
-   pay
+   pay (Premium only or Vault)
 
    gm
 
@@ -155,7 +155,7 @@
 
    unjail
 
-   gamble (Predict a number between 1 to 20)
+   gamble (Predict a number between 1 to 100 pay 50 each)
 
    gmc
 
@@ -167,6 +167,8 @@
 
    setspawn
 
-   home (Homelimit 3) *Work in progress*
+   home (Homelimit default: lessentials.home.set.<limit>)
 
-   sethome *Work in progress*
+   sethome
+
+   delhome
