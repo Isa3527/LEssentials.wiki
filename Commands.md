@@ -167,8 +167,8 @@
 
    setspawn
 
-   home (Homelimit default: lessentials.home.set.<limit>)
+   home
 
-   sethome
+   sethome (Homelimit default: lessentials.home.set.<limit> max: 14 admin: lessentials.home.set.admin)
 
    delhome
