@@ -1,4 +1,4 @@
-### **87 Total Commands**
+### **88 Total Commands**
    gamemode
 
    fly
@@ -174,3 +174,5 @@
    delhome
 
    buy
+
+   price
