@@ -1,4 +1,4 @@
-### **86 Total Commands**
+### **87 Total Commands**
    gamemode
 
    fly
@@ -172,3 +172,5 @@
    sethome (Homelimit default: lessentials.home.set.<limit> max: 14 admin: lessentials.home.set.admin)
 
    delhome
+
+   buy
