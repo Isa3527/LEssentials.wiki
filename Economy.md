@@ -11,6 +11,8 @@ Commands working with LEssentials Economy:
 # Vault Economy
 The Vault-Economy is a Economy using the VaultAPI.
 
+SpigotMC - https://www.spigotmc.org/resources/vault.34315/
+
 To get this to be working you need to install the Vault Plugin into your server with an Plugin that is supported by Vault to establish a Economy connection.
 
 Commands working with Vault Economy:
