@@ -151,11 +151,11 @@
 
    cl **REMOVED**
 
-   jail
+   jail **REMOVED (Temporary)**
 
-   setjail
+   setjail **REMOVED (Temporary)**
 
-   unjail
+   unjail **REMOVED (Temporary)**
 
    gamble (Predict a number between 1 to 100 pay 50 each)
 
