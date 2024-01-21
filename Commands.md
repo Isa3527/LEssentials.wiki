@@ -1,4 +1,4 @@
-### **88 Total Commands**
+### **89 Total Commands**
    gamemode **REWORKED**
 
    fly **REWORKED**
@@ -87,9 +87,11 @@
 
    adminmenu **REMOVED (Temporary)**
 
-   warp
+   warp **REWORKED**
 
-   setwarp
+   setwarp **REWORKED**
+
+   delwarp **REWORKED**
 
    broadcast
 
@@ -97,7 +99,7 @@
 
    adminchat **REMOVED (Temporary)**
 
-   warps
+   warps **REWORKED**
 
    mute (Premium only)
 
@@ -167,11 +169,11 @@
 
    setspawn **REMOVED (Temporary)**
 
-   home
+   home **REWORKED**
 
-   sethome (Homelimit default: lessentials.home.set.<limit> max: 14 admin: lessentials.home.set.admin)
+   sethome (Homelimit default: lessentials.home.set.<limit> max: 14 admin: lessentials.home.set.admin) **REWORKED**
 
-   delhome
+   delhome **REWORKED**
 
    buy
 
