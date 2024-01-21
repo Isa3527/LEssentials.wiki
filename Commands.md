@@ -47,7 +47,7 @@
 
    v **REWORKED**
 
-   heal
+   heal **REWORKED**
 
    chatclear
 
