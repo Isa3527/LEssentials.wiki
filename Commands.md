@@ -49,11 +49,11 @@
 
    heal **REWORKED**
 
-   chatclear
+   chatclear **REWORKED**
 
-   cc
+   cc **REWORKED**
 
-   feed
+   feed **REWORKED**
 
    help
 
