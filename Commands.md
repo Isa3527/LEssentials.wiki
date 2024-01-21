@@ -1,4 +1,4 @@
-# 2 Commands
+# 38 Commands
 
 /gamemode - /gm
    Usage: /<command> <0/1/2/3/creative/survival/adventure/spectator> <player>
