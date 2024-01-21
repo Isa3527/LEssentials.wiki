@@ -21,6 +21,7 @@
    Usage: /<command> <entity>
 
 /enderchest - /ec
+
    Usage: /<command> <player>
 
 /sun
@@ -104,6 +105,7 @@
    Usage: /<command> <home>
 
 /sethome
+
    Usage: /<command> <name>
 
 /delhome
