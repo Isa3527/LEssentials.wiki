@@ -23,11 +23,11 @@
 
    thunder **REWORKED**
 
-   msg
+   msg **REWORKED**
 
-   reload
+   reload **REMOVED**
 
-   rl
+   rl **REMOVED**
 
    sudo
 
