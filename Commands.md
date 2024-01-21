@@ -69,15 +69,15 @@
 
    acceptgift **REMOVED (Temporary)**
 
-   kick
+   kick **REWORKED**
 
    helloworld **REMOVED (Temporary)**
 
-   give
+   give **REWORKED**
 
    gift **REMOVED (Temporary)**
 
-   sign
+   sign **REWORKED**
 
    rename
 
