@@ -155,3 +155,7 @@
 /wartung
 
    Usage: /command
+
+/event
+
+   Usage: /command <join/create/delete>
