@@ -1,4 +1,6 @@
-# LEApi
+# INFORMATION The API is not integrated in the 7.0 use the 6.5 or wait for the next update 8.0
+
+# LEssentials API
 Its an integrated API System for other plugins.
 Just like the Economy system of LEssentials is the API easy usable.
 The features of the API are made by the users suggestions.
