@@ -1,5 +1,5 @@
 # LEssentials Economy
-The self-made Economy System ist only available to users with a license and a working MySQL Server.
+The self-made Economy System is only available for users with a working MySQL Server.
 
 The MySQL Connection can be established by setting the Login Information into the config.yml under the mysql section.
 
@@ -7,6 +7,8 @@ Commands working with LEssentials Economy:
 - /setmoney
 - /money
 - /pay
+- /buy
+- /sell
 
 # Vault Economy
 The Vault-Economy is a Economy using the VaultAPI.
@@ -18,3 +20,6 @@ To get this to be working you need to install the Vault Plugin into your server 
 Commands working with Vault Economy:
 - /money
 - /pay
+- /setmoney
+- /buy
+- /sell
