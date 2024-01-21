@@ -93,7 +93,7 @@
 
    delwarp **REWORKED**
 
-   broadcast
+   broadcast **REWORKED**
 
    teamchat **REMOVED (Temporary)**
 
@@ -119,15 +119,15 @@
 
    pm **REMOVED (Temporary)**
 
-   invsee
+   invsee **REWORKED**
 
-   god
+   god **REWORKED**
 
    cenchant **REMOVED**
 
-   trash
+   trash **REWORKED**
 
-   craft
+   craft **REWORKED**
 
    enchant **REMOVED**
 
