@@ -35,13 +35,13 @@
 
    setmoney (Premium only)
 
-   pay (Premium only or Vault)
+   pay (Premium only or Vault) **REWORKED**
 
    gm **REWORKED**
 
    status (admin command not for regular players)
 
-   bank
+   bank **REMOVED**
 
    tpall **REWORKED**
 
