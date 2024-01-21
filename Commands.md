@@ -101,13 +101,13 @@
 
    warps **REWORKED**
 
-   mute (Premium only)
+   mute **REMOVED (Temporary)**
 
-   unmute (Premium only)
+   unmute **REMOVED (Temporary)**
 
-   ban (Premium only)
+   ban **REMOVED (Temporary)**
 
-   unban (Premium only)
+   unban **REMOVED (Temporary)**
 
    maintenance **REMOVED (Temporary)**
 
@@ -141,7 +141,7 @@
 
    ai (GPT Key required)  **REMOVED (Temporary)**
 
-   sell
+   sell **REWORKED**
 
    adminlog **REMOVED (Temporary)**
 
@@ -157,7 +157,7 @@
 
    unjail **REMOVED (Temporary)**
 
-   gamble (Predict a number between 1 to 100 pay 50 each)
+   gamble **REMOVED**
 
    gmc  **REMOVED (Temporary)**
 
@@ -175,6 +175,6 @@
 
    delhome **REWORKED**
 
-   buy
+   buy **REWORKED**
 
-   price
+   price **REWORKED**
