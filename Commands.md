@@ -1,4 +1,4 @@
-# 38 Commands
+# 39 Commands
 
 /gamemode - /gm
 
@@ -151,3 +151,6 @@
 /price
 
    Usage: /command <material>
+
+/wartung
+   Usage: /command
