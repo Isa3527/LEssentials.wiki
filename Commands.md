@@ -55,7 +55,7 @@
 
    feed **REWORKED**
 
-   help
+   help **REMOVED (Temporary)**
 
    tphere
 
