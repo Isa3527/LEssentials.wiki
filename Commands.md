@@ -29,7 +29,7 @@
 
    rl **REMOVED**
 
-   sudo
+   sudo **REWORKED**
 
    money (Premium only or Vault)
 
@@ -37,7 +37,7 @@
 
    pay (Premium only or Vault)
 
-   gm
+   gm **REWORKED**
 
    status (admin command not for regular players)
 
