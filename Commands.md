@@ -1,27 +1,27 @@
 ### **88 Total Commands**
-   gamemode
+   gamemode **REWORKED**
 
-   fly
+   fly **REWORKED**
 
-   tp
+   tp **REWORKED**
 
-   vanish
+   vanish **REWORKED**
 
-   spawnmob
+   spawnmob **REWORKED**
 
-   enderchest
+   enderchest **REWORKED**
 
-   ec
+   ec **REWORKED**
 
-   day
+   day **REWORKED**
 
-   night
+   night **REWORKED**
 
-   sun
+   sun **REWORKED**
 
-   storm
+   storm **REWORKED**
 
-   thunder
+   thunder **REWORKED**
 
    msg
 
