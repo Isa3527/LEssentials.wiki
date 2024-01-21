@@ -1,115 +1,151 @@
 # 38 Commands
 
 /gamemode - /gm
+
    Usage: /<command> <0/1/2/3/creative/survival/adventure/spectator> <player>
 
 /fly
+
    Usage: /<command> <player>
 
 /teleport - /tp
+
    Usage: /<command> <player>
 
 /vanish - /v
+
    Usage: /<command> <player>
 
 /spawnmob
+
    Usage: /<command> <entity>
 
 /enderchest - /ec
    Usage: /<command> <player>
 
 /sun
+
    Usage: /<command>
 
 /night
+
    Usage: /<command>
 
 /day
+
    Usage: /<command>
 
 /storm
+
    Usage: /<command>
 
 /thunder
+
    Usage: /<command>
 
 /message - /msg
+
    Usage: /<command> <player> <message..>
 
 /sudo
+
    Usage: /<command> <player> <command..>
 
 /teleportall - /tpall
+
    Usage: /<command>
 
 /heal
+
    Usage: /<command> <player>
 
 /clearchat - /cc
+
    Usage: /<command> <anonym/public>
 
 /feed
+
    Usage: /<command>
 
 /teleporthere - /tphere
+
    Usage: /<command> <player>
 
 /give
+
    Usage: /<command> <material> <amount>
 
 /sign
+
    Usage: /<command> <message..>
 
 /rename
+
    Usage: /<command> <name>
 
 /warp
+
    Usage: /<command> <warp>
 
 /warps
+
    Usage: /<command>
 
 /setwarp
+
    Usage: /<command> <name>
 
 /delwarp
+
    Usage: /<command> <warp>
 
 /home
+
    Usage: /<command> <home>
 
 /sethome
    Usage: /<command> <name>
 
 /delhome
+
    Usage: /<command> <home>
 
 /broadcast
+
    Usage: /<command> <message>
 
 /invsee
+
    Usage: /<command> <player>
 
 /god
+
    Usage: /<command> <player>
 
 /trash
+
    Usage: /<command>
 
 /pay
+
    Usage: /<command> <player> <money>
 
 /setmoney
+
    Usage: /<command> <player> <money>
 
 /money - /bal - /balance
+
    Usage: /<command> <player>
 
 /sell
+
    Usage: /<command> (Item in Hand needed)
 
 /buy
+
    Usage: /<command> <material> <amount>
 
 /price
+
    Usage: /<command> <material>
