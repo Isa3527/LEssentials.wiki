@@ -31,9 +31,9 @@
 
    sudo **REWORKED**
 
-   money (Premium only or Vault)
+   money (Premium only or Vault) **REWORKED**
 
-   setmoney (Premium only)
+   setmoney (Premium only) **REWORKED**
 
    pay (Premium only or Vault) **REWORKED**
 
