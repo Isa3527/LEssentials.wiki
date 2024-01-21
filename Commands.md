@@ -1,180 +1,115 @@
-### **89 Total Commands**
-   gamemode **REWORKED**
+# 2 Commands
 
-   fly **REWORKED**
+/gamemode - /gm
+   Usage: /<command> <0/1/2/3/creative/survival/adventure/spectator> <player>
 
-   tp **REWORKED**
+/fly
+   Usage: /<command> <player>
 
-   vanish **REWORKED**
+/teleport - /tp
+   Usage: /<command> <player>
 
-   spawnmob **REWORKED**
+/vanish - /v
+   Usage: /<command> <player>
 
-   enderchest **REWORKED**
+/spawnmob
+   Usage: /<command> <entity>
 
-   ec **REWORKED**
+/enderchest - /ec
+   Usage: /<command> <player>
 
-   day **REWORKED**
+/sun
+   Usage: /<command>
 
-   night **REWORKED**
+/night
+   Usage: /<command>
 
-   sun **REWORKED**
+/day
+   Usage: /<command>
 
-   storm **REWORKED**
+/storm
+   Usage: /<command>
 
-   thunder **REWORKED**
+/thunder
+   Usage: /<command>
 
-   msg **REWORKED**
+/message - /msg
+   Usage: /<command> <player> <message..>
 
-   reload **REMOVED**
+/sudo
+   Usage: /<command> <player> <command..>
 
-   rl **REMOVED**
+/teleportall - /tpall
+   Usage: /<command>
 
-   sudo **REWORKED**
+/heal
+   Usage: /<command> <player>
 
-   money (Premium only or Vault) **REWORKED**
+/clearchat - /cc
+   Usage: /<command> <anonym/public>
 
-   setmoney (Premium only) **REWORKED**
+/feed
+   Usage: /<command>
 
-   pay (Premium only or Vault) **REWORKED**
+/teleporthere - /tphere
+   Usage: /<command> <player>
 
-   gm **REWORKED**
+/give
+   Usage: /<command> <material> <amount>
 
-   status (admin command not for regular players)
+/sign
+   Usage: /<command> <message..>
 
-   bank **REMOVED**
+/rename
+   Usage: /<command> <name>
 
-   tpall **REWORKED**
+/warp
+   Usage: /<command> <warp>
 
-   v **REWORKED**
+/warps
+   Usage: /<command>
 
-   heal **REWORKED**
+/setwarp
+   Usage: /<command> <name>
 
-   chatclear **REWORKED**
+/delwarp
+   Usage: /<command> <warp>
 
-   cc **REWORKED**
+/home
+   Usage: /<command> <home>
 
-   feed **REWORKED**
+/sethome
+   Usage: /<command> <name>
 
-   help **REMOVED (Temporary)**
+/delhome
+   Usage: /<command> <home>
 
-   tphere **REWORKED**
+/broadcast
+   Usage: /<command> <message>
 
-   admin **REMOVED (Temporary)**
+/invsee
+   Usage: /<command> <player>
 
-   setgroup **REMOVED (Temporary)**
+/god
+   Usage: /<command> <player>
 
-   event **REMOVED (Temporary)**
+/trash
+   Usage: /<command>
 
-   washere **REMOVED (Temporary)**
+/pay
+   Usage: /<command> <player> <money>
 
-   acceptgift **REMOVED (Temporary)**
+/setmoney
+   Usage: /<command> <player> <money>
 
-   kick **REWORKED**
+/money - /bal - /balance
+   Usage: /<command> <player>
 
-   helloworld **REMOVED (Temporary)**
+/sell
+   Usage: /<command> (Item in Hand needed)
 
-   give **REWORKED**
+/buy
+   Usage: /<command> <material> <amount>
 
-   gift **REMOVED (Temporary)**
-
-   sign **REWORKED**
-
-   rename **REWORKED**
-
-   tpa **REMOVED (Temporary)**
-
-   tpaccept **REMOVED (Temporary)**
-
-   adminmenu **REMOVED (Temporary)**
-
-   warp **REWORKED**
-
-   setwarp **REWORKED**
-
-   delwarp **REWORKED**
-
-   broadcast **REWORKED**
-
-   teamchat **REMOVED (Temporary)**
-
-   adminchat **REMOVED (Temporary)**
-
-   warps **REWORKED**
-
-   mute **REMOVED (Temporary)**
-
-   unmute **REMOVED (Temporary)**
-
-   ban **REMOVED (Temporary)**
-
-   unban **REMOVED (Temporary)**
-
-   maintenance **REMOVED (Temporary)**
-
-   afk **REMOVED**
-
-   pmenu **REMOVED (Temporary)**
-
-   plotmenu **REMOVED (Temporary)**
-
-   pm **REMOVED (Temporary)**
-
-   invsee **REWORKED**
-
-   god **REWORKED**
-
-   cenchant **REMOVED**
-
-   trash **REWORKED**
-
-   craft **REWORKED**
-
-   enchant **REMOVED**
-
-   spawn **REMOVED (Temporary)**
-
-   amenu **REMOVED (Temporary)**
-
-   adminm **REMOVED (Temporary)**
-
-   am **REMOVED (Temporary)**
-
-   ai (GPT Key required)  **REMOVED (Temporary)**
-
-   sell **REWORKED**
-
-   adminlog **REMOVED (Temporary)**
-
-   changelang **REMOVED**
-
-   changelanguage **REMOVED**
-
-   cl **REMOVED**
-
-   jail **REMOVED (Temporary)**
-
-   setjail **REMOVED (Temporary)**
-
-   unjail **REMOVED (Temporary)**
-
-   gamble **REMOVED**
-
-   gmc  **REMOVED (Temporary)**
-
-   gms **REMOVED (Temporary)**
-
-   gmsp **REMOVED (Temporary)**
-
-   gma **REMOVED (Temporary)**
-
-   setspawn **REMOVED (Temporary)**
-
-   home **REWORKED**
-
-   sethome (Homelimit default: lessentials.home.set.<limit> max: 14 admin: lessentials.home.set.admin) **REWORKED**
-
-   delhome **REWORKED**
-
-   buy **REWORKED**
-
-   price **REWORKED**
+/price
+   Usage: /<command> <material>
