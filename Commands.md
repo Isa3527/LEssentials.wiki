@@ -2,152 +2,152 @@
 
 /gamemode - /gm
 
-   Usage: /<command> <0/1/2/3/creative/survival/adventure/spectator> <player>
+   Usage: /<cmd> <0/1/2/3/creative/survival/adventure/spectator> <player>
 
 /fly
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /teleport - /tp
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /vanish - /v
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /spawnmob
 
-   Usage: /<command> <entity>
+   Usage: /<cmd> <entity>
 
 /enderchest - /ec
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /sun
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /night
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /day
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /storm
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /thunder
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /message - /msg
 
-   Usage: /<command> <player> <message..>
+   Usage: /<cmd> <player> <message..>
 
 /sudo
 
-   Usage: /<command> <player> <command..>
+   Usage: /<cmd> <player> <command..>
 
 /teleportall - /tpall
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /heal
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /clearchat - /cc
 
-   Usage: /<command> <anonym/public>
+   Usage: /<cmd> <anonym/public>
 
 /feed
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /teleporthere - /tphere
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /give
 
-   Usage: /<command> <material> <amount>
+   Usage: /<cmd> <material> <amount>
 
 /sign
 
-   Usage: /<command> <message..>
+   Usage: /<cmd> <message..>
 
 /rename
 
-   Usage: /<command> <name>
+   Usage: /<cmd> <name>
 
 /warp
 
-   Usage: /<command> <warp>
+   Usage: /<cmd> <warp>
 
 /warps
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /setwarp
 
-   Usage: /<command> <name>
+   Usage: /<cmd> <name>
 
 /delwarp
 
-   Usage: /<command> <warp>
+   Usage: /<cmd> <warp>
 
 /home
 
-   Usage: /<command> <home>
+   Usage: /<cmd> <home>
 
 /sethome
 
-   Usage: /<command> <name>
+   Usage: /<cmd> <name>
 
 /delhome
 
-   Usage: /<command> <home>
+   Usage: /<cmd> <home>
 
 /broadcast
 
-   Usage: /<command> <message>
+   Usage: /<cmd> <message>
 
 /invsee
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /god
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /trash
 
-   Usage: /<command>
+   Usage: /<cmd>
 
 /pay
 
-   Usage: /<command> <player> <money>
+   Usage: /<cmd> <player> <money>
 
 /setmoney
 
-   Usage: /<command> <player> <money>
+   Usage: /<cmd> <player> <money>
 
 /money - /bal - /balance
 
-   Usage: /<command> <player>
+   Usage: /<cmd> <player>
 
 /sell
 
-   Usage: /<command> (Item in Hand needed)
+   Usage: /<cmd> (Item in Hand needed)
 
 /buy
 
-   Usage: /<command> <material> <amount>
+   Usage: /<cmd> <material> <amount>
 
 /price
 
-   Usage: /<command> <material>
+   Usage: /<cmd> <material>
