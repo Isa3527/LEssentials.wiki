@@ -57,35 +57,35 @@
 
    help **REMOVED (Temporary)**
 
-   tphere
+   tphere **REWORKED**
 
-   admin
+   admin **REMOVED (Temporary)**
 
-   setgroup
+   setgroup **REMOVED (Temporary)**
 
-   event
+   event **REMOVED (Temporary)**
 
-   washere
+   washere **REMOVED (Temporary)**
 
-   acceptgift
+   acceptgift **REMOVED (Temporary)**
 
    kick
 
-   helloworld
+   helloworld **REMOVED (Temporary)**
 
    give
 
-   gift
+   gift **REMOVED (Temporary)**
 
    sign
 
    rename
 
-   tpa
+   tpa **REMOVED (Temporary)**
 
-   tpaccept
+   tpaccept **REMOVED (Temporary)**
 
-   adminmenu
+   adminmenu **REMOVED (Temporary)**
 
    warp
 
@@ -93,9 +93,9 @@
 
    broadcast
 
-   teamchat
+   teamchat **REMOVED (Temporary)**
 
-   adminchat
+   adminchat **REMOVED (Temporary)**
 
    warps
 
@@ -107,47 +107,47 @@
 
    unban (Premium only)
 
-   maintenance
+   maintenance **REMOVED (Temporary)**
 
-   afk
+   afk **REMOVED**
 
-   pmenu
+   pmenu **REMOVED (Temporary)**
 
-   plotmenu
+   plotmenu **REMOVED (Temporary)**
 
-   pm
+   pm **REMOVED (Temporary)**
 
    invsee
 
    god
 
-   cenchant
+   cenchant **REMOVED**
 
    trash
 
    craft
 
-   enchant
+   enchant **REMOVED**
 
-   spawn
+   spawn **REMOVED (Temporary)**
 
-   amenu
+   amenu **REMOVED (Temporary)**
 
-   adminm
+   adminm **REMOVED (Temporary)**
 
-   am
+   am **REMOVED (Temporary)**
 
-   ai (GPT Key required)
+   ai (GPT Key required)  **REMOVED (Temporary)**
 
    sell
 
-   adminlog
+   adminlog **REMOVED (Temporary)**
 
-   changelang
+   changelang **REMOVED**
 
-   changelanguage
+   changelanguage **REMOVED**
 
-   cl
+   cl **REMOVED**
 
    jail
 
@@ -157,15 +157,15 @@
 
    gamble (Predict a number between 1 to 100 pay 50 each)
 
-   gmc
+   gmc  **REMOVED (Temporary)**
 
-   gms
+   gms **REMOVED (Temporary)**
 
-   gmsp
+   gmsp **REMOVED (Temporary)**
 
-   gma
+   gma **REMOVED (Temporary)**
 
-   setspawn
+   setspawn **REMOVED (Temporary)**
 
    home
 
