@@ -43,9 +43,9 @@
 
    bank
 
-   tpall
+   tpall **REWORKED**
 
-   v
+   v **REWORKED**
 
    heal
 
