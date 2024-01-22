@@ -163,3 +163,11 @@
 /tpa
 
    Usage: /command <player>
+
+/tpaccept
+
+   Usage: /command
+
+/tpacancel
+
+   Usage: /command
