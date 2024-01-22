@@ -1,4 +1,4 @@
-# 40 Commands
+# 41 Commands
 
 /gamemode - /gm
 
@@ -159,3 +159,7 @@
 /event
 
    Usage: /command <join/create/delete>
+
+/tpa
+
+   Usage: /command <player>
