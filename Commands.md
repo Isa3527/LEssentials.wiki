@@ -1,4 +1,4 @@
-# 41 Commands
+# 42 Commands
 
 /gamemode - /gm
 
@@ -169,5 +169,9 @@
    Usage: /command
 
 /tpacancel
+
+   Usage: /command
+
+/r
 
    Usage: /command
