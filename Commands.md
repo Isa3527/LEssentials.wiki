@@ -1,4 +1,4 @@
-# 42 Commands
+# 43 Commands
 
 /gamemode - /gm
 
@@ -175,3 +175,9 @@
 /r
 
    Usage: /command
+   Requirements: Another User used /msg <player> to u
+
+/undobuy
+
+   Usage: /command
+   Requirements: Used /buy successfully a few moments before
