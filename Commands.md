@@ -1,4 +1,4 @@
-# 43 Commands
+# 44 Commands
 
 /gamemode - /gm
 
@@ -181,3 +181,7 @@
 
    Usage: /command
    Requirements: Used /buy successfully a few moments before
+
+/skull
+
+   Usage: /command <name>
