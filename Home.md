@@ -13,7 +13,8 @@ Effortlessly manage the economy across multiple servers with seamless MySQL and 
 Take full control with a flexible configuration system. From changing the prefix to individual permissions, the entire plugin can be customized to suit your server's unique needs. You can even set specific worlds where a special permission is required to use the fly command.
 
 ## Translation
-Tailor the plugin to your community's language preferences. Every message sent by the plugin can be modified through the language.yml file.
+Tailor the plugin to your community's language preferences. Every message sent by the plugin can be modified through the language file out of the language folder.
+Every User can change its own language for the plugin to be displayed.
 
 ## Event System
 Host engaging events effortlessly. Event hosts can initiate an event, triggering a broadcast to inform all players on the server on how to join. When the event concludes, another broadcast announces its end.
