@@ -185,3 +185,28 @@
 /skull
 
    Usage: /command <name>
+
+/ban
+
+   Usage: /command <name> <reason>
+   Usage: /command <name> custom <reason>
+
+/unban
+
+   Usage: /command <name>
+
+/tempban
+
+   Usage: /command <name> <minutes>
+
+/createholo
+
+   Usage: /command <text>
+
+/getholo
+
+   Usage: /command
+
+/delholo
+
+   Usage: /command <id>
