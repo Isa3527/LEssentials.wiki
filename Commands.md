@@ -1,4 +1,4 @@
-# 50 Commands
+# 51 Commands
 
 /gamemode - /gm
 
@@ -185,6 +185,10 @@
 /skull
 
    Usage: /command <name>
+
+/craft
+
+   Usage: /command
 
 /ban
 
