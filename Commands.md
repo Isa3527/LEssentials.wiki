@@ -1,4 +1,4 @@
-# 44 Commands
+# 50 Commands
 
 /gamemode - /gm
 
