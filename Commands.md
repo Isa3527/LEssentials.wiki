@@ -1,4 +1,4 @@
-# 51 Commands
+# 50 Commands
 
 /gamemode - /gm
 
@@ -206,10 +206,6 @@
 /createholo
 
    Usage: /command <text>
-
-/getholo
-
-   Usage: /command
 
 /delholo
 
