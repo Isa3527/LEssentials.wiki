@@ -1,4 +1,4 @@
-# 50 Commands
+# 51 Commands
 
 /gamemode - /gm
 
@@ -210,3 +210,8 @@
 /delholo
 
    Usage: /command <id>
+
+/guild
+
+   Usage: /command <menu/leave/invite/accept/delete/create>
+   Usage: /command <invite/create> <name/player>
