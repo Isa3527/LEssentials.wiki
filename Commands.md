@@ -215,3 +215,4 @@
 
    Usage: /command <menu/leave/invite/accept/delete/create>
    Usage: /command <invite/create> <name/player>
+   Usage: /command broadcast <text..>
