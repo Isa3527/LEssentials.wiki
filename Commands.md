@@ -1,4 +1,4 @@
-# 51 Commands
+# 53 Commands
 
 /gamemode - /gm
 
@@ -216,3 +216,14 @@
    Usage: /command <menu/leave/invite/accept/delete/create>
    Usage: /command <invite/create> <name/player>
    Usage: /command broadcast <text..>
+
+/gift
+
+   Usage: /command <player>
+   Requirements: Item in hand
+
+
+/opengift
+
+   Usage: /command
+   Requirements: Got an gift by another user that used /gift <player>
