@@ -1,4 +1,4 @@
-# 53 Commands
+# 54 Commands
 
 /gamemode - /gm
 
@@ -227,3 +227,7 @@
 
    Usage: /command
    Requirements: Got an gift by another user that used /gift <player>
+
+/friends - /f
+
+   Usage: /command <accept/decline/remove/request/menu> <player>
