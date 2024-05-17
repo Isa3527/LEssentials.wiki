@@ -230,4 +230,5 @@
 
 /friends - /f
 
-   Usage: /command <accept/decline/remove/request/menu> <player>
+   Usage: /command <accept/decline/remove/request/list> <player>
+   Information: Clicking on ur profile in /menu directs you to your Friends list (/f list - /friends list)
