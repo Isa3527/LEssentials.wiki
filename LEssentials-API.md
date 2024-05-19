@@ -32,6 +32,58 @@ public class Main extends JavaPlugin {
 ```
 
 ## API Features (Last API-Update: 19.05.2024)
+* BanAPI 
+```java
+getLApi().getBanAPI()
+```
+* EconomyAPI 
+```java
+getLApi().getEconomyAPI()
+```
+* VaultEconomy 
+```java
+getLApi().getVaultEconomy()
+```
+* MuteAPI 
+```java
+getLApi().getMuteAPI()
+```
+* GuildAPI 
+```java
+getLApi().getGuildAPI()
+```
+* FriendsAPI 
+```java
+getLApi().getFriendsAPI()
+```
+* EventAPI 
+```java
+getLApi().getEventAPI()
+```
+* GiftAPI 
+```java
+getLApi().getGiftAPI()
+```
+* HoloAPI 
+```java
+getLApi().getHoloAPI()
+```
+* DiscordAPI 
+```java
+getLApi().getDiscordAPI()
+```
+* TranslationAPI 
+```java
+getLApi().getTranslationAPI()
+```
+* EssentialAPI 
+```java
+getLApi().getEssentialAPI()
+```
+* ConfigAPI 
+```java
+getLApi().getConfigAPI()
+```
 
 ### LEssentialsAPI
 ```java
@@ -100,6 +152,74 @@ public class TestCommand implements CommandExecutor {
 									// automatically messages if permissions
 									// are not given via TranslationAPI
 				Test.getLApi().getHoloAPI().createHolo("Hello World!", player.getLocation());
+			}
+		}
+		return false;
+	}
+
+}
+```
+
+### BanAPI
+```java
+public class TestCommand implements CommandExecutor {
+
+	@Override
+	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+		if (Core.isPlayer(sender, true)) { // CommandSender to identify and true for it needs to be a player (messages
+											// are automatically sent via TranslationAPI)
+			Player player = (Player) sender;
+			if (Core.hasPermission(player, Core.getPermission("test.use"))) { // Same as player.hasPermission but sends
+									// automatically messages if permissions
+									// are not given via TranslationAPI
+				//This example is how u can ban urself via BanAPI
+				Test.getLApi().getBanAPI().banPlayer(player, BanReason.HACKING); // Using Enum BanReason
+				Test.getLApi().getBanAPI().banPlayer(player, "Hacking"); // Using Custom Reasons
+			}
+		}
+		return false;
+	}
+
+}
+```
+
+### MuteAPI
+```java
+public class TestCommand implements CommandExecutor {
+
+	@Override
+	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+		if (Core.isPlayer(sender, true)) { // CommandSender to identify and true for it needs to be a player (messages
+											// are automatically sent via TranslationAPI)
+			Player player = (Player) sender;
+			if (Core.hasPermission(player, Core.getPermission("test.use"))) { // Same as player.hasPermission but sends
+									// automatically messages if permissions
+									// are not given via TranslationAPI
+				//This example is how u can ban urself via MuteAPI
+				Test.getLApi().getMuteAPI().mutePlayer(player);
+			}
+		}
+		return false;
+	}
+
+}
+```
+
+### FriendsAPI
+```java
+public class TestCommand implements CommandExecutor {
+
+	@Override
+	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+		if (Core.isPlayer(sender, true)) { // CommandSender to identify and true for it needs to be a player (messages
+											// are automatically sent via TranslationAPI)
+			Player player = (Player) sender;
+			if (Core.hasPermission(player, Core.getPermission("test.use"))) { // Same as player.hasPermission but sends
+									// automatically messages if permissions
+									// are not given via TranslationAPI
+				//This example is how u can friend urself via FriendsAPI
+				Test.getLApi().getFriendsAPI().sentFriendRequest(player, player); // Sending the request
+				Test.getLApi().getFriendsAPI().acceptFriendRequest(player, player); // Accepting the request
 			}
 		}
 		return false;
