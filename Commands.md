@@ -211,6 +211,10 @@
 
    Usage: /command <id>
 
+/getholo
+
+   Usage: /command
+
 /guild
 
    Usage: /command <menu/leave/invite/accept/delete/create>
