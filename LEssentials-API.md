@@ -13,50 +13,42 @@ The setup can look like this.
 
 ```java
 import org.bukkit.plugin.java.JavaPlugin;
-import de.lemcraft.essentials.api.API;
+
+import de.isa.lessentials.api.LEssentialsAPI;
 
 public class Main extends JavaPlugin {
 
-  private static Main instance;
-  private static API api = null;
-
-  public static API getApi() {
-    return api;
-  }
-
-  public static Main getInstance() {
-		return instance;
+	private static LEssentialsAPI lapi;
+	
+	public static LEssentialsAPI getLApi() {
+		return lapi;
 	}
-
-  public void onEnable() {
-		instance = this;
-    api = new API();
-  }
-
+	
+	public void onEnable() {
+		lapi = new LEssentialsAPI(this);
+	}
+	
 }
+
 ```
 
-## API Features (Last API-Update: 24.11.2023)
+## API Features (Last API-Update: 19.05.2024)
 
-### Players API
+### LEssentialsAPI
 ```java
-import org.bukkit.command.Command;
-import org.bukkit.command.CommandExecutor;
-import org.bukkit.command.CommandSender;
-
-public class TestApi implements CommandExecutor {
+public class TestCommand implements CommandExecutor {
 
 	@Override
 	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
 		if (sender instanceof Player) {
 			Player player = (Player) sender;
-			if (Main.getApi().getPlayersAPI().isPlayerNew == false) {
-				Main.getApi().getPlayersAPI().changeIsNewState(player, Main.getInstance(), true);
+			if (Test.getLApi().isPlayerNew(player)) {
+				Test.getLApi().changePlayerData(player, "hasPlayed", true);
 			} else {
-				player.sendMessage(Core.getLanguageText("noPerm", true, player));
+				player.sendMessage(Core.getLanguageText("noPerm", Core.getLanguage(player)));
 			}
 		} else {
-			sender.sendMessage(Core.getLanguageText("noPlayer", true, sender));
+			sender.sendMessage(Core.getLanguageText("noPlayer", Core.getLanguage(sender)));
 		}
 		return false;
 	}
@@ -66,17 +58,13 @@ public class TestApi implements CommandExecutor {
 
 ### Discord API
 ```java
-import org.bukkit.command.Command;
-import org.bukkit.command.CommandExecutor;
-import org.bukkit.command.CommandSender;
-
-public class TestApi implements CommandExecutor {
+public class TestCommand implements CommandExecutor {
 
 	@Override
 	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
-		Main.getApi().getDiscordAPI().setWebhook("hereshouldbeyourwebhook");
-		Main.getApi().getDiscordAPI().sendMessageViaWebhook("This is a regular message in discord");
-		Main.getApi().getDiscordAPI().sendMessageViaWebhook("Title","This is a message with title in discord");
+		Test.getLApi().getDiscordAPI().setWebhook("hereshouldbeyourwebhook");
+		Test.getLApi().getDiscordAPI().sendMessageViaWebhook("This is a regular message in discord");
+		Test.getLApi().getDiscordAPI().sendMessageViaWebhook("Title","This is a message with title in discord");
 		return false;
 	}
 
@@ -85,19 +73,40 @@ public class TestApi implements CommandExecutor {
 
 ### Config API
 ```java
-import org.bukkit.command.Command;
-import org.bukkit.command.CommandExecutor;
-import org.bukkit.command.CommandSender;
-
-public class TestApi implements CommandExecutor {
+public class TestCommand implements CommandExecutor {
 
 	@Override
 	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
-		Main.getApi().getConfigsAPI().createConfig("config", Main.getInstance()); // The File type is automatically set by the API "config.json"
-		Main.getApi().getConfigsAPI().getConfig().setDefaultValue("test.user",true);
-		Main.getApi().getConfigsAPI().getConfig().setvalue("test.user", false); //This is a boolean
-		Main.getApi().getConfigsAPI().getConfig().getBoolean("test.user"); //getBoolean,getString,getInt,getLong etc. (for lists: getIntList,getStringList)
-		Main.getApi().getConfigsAPI().getConfig().save();
+		if (Core.isPlayer(sender, true)) { // CommandSender to identify and true for it needs to be a player (messages
+											// are automatically sent via TranslationAPI)
+			Player player = (Player) sender;
+			if (Core.hasPermission(player, Core.getPermission("test.use"))) { // Same as player.hasPermission but sends
+																// automatically messages if permissions
+																// are not given via TranslationAPI
+				Test.getLApi().getHoloAPI().createHolo("Hello World!", player.getLocation());
+			}
+		}
+		return false;
+	}
+
+}
+```
+
+### HoloAPI
+```java
+public class TestCommand implements CommandExecutor {
+
+	@Override
+	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
+		if (Core.isPlayer(sender, true)) { // CommandSender to identify and true for it needs to be a player (messages
+											// are automatically sent via TranslationAPI)
+			Player player = (Player) sender;
+			if (Core.hasPermission(player, Core.getPermission("test.use"))) { // Same as player.hasPermission but sends
+									// automatically messages if permissions
+									// are not given via TranslationAPI
+				Test.getLApi().getHoloAPI().createHolo("Hello World!", player.getLocation());
+			}
+		}
 		return false;
 	}
 
