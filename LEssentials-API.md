@@ -77,15 +77,11 @@ public class TestCommand implements CommandExecutor {
 
 	@Override
 	public boolean onCommand(CommandSender sender, Command command, String label, String[] args) {
-		if (Core.isPlayer(sender, true)) { // CommandSender to identify and true for it needs to be a player (messages
-											// are automatically sent via TranslationAPI)
-			Player player = (Player) sender;
-			if (Core.hasPermission(player, Core.getPermission("test.use"))) { // Same as player.hasPermission but sends
-																// automatically messages if permissions
-																// are not given via TranslationAPI
-				Test.getLApi().getHoloAPI().createHolo("Hello World!", player.getLocation());
-			}
-		}
+		Test.getLApi().getConfigAPI().createConfig("config", Test.getInstance()); // The File type is automatically set by the API "config.json"
+		Test.getLApi().getConfigAPI().getConfig().setDefaultValue("test.user",true);
+		Test.getLApi().getConfigAPI().getConfig().setValue("test.user", false); //This is a boolean
+		Test.getLApi().getConfigAPI().getConfig().getBoolean("test.user"); //getBoolean, getString, getInt, getLong etc. (for lists: getIntList, getStringList)
+		Test.getLApi().getConfigAPI().getConfig().save();
 		return false;
 	}
 
