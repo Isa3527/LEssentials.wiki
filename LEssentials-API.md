@@ -31,12 +31,12 @@ public class Main extends JavaPlugin {
 
 ```
 
-## API Features (Last API-Update: 19.05.2024)
-* BanAPI 
+## API Features (Last API-Update: 16.10.2024)
+* BanAPI _requires LEssentials_
 ```java
 getLApi().getBanAPI()
 ```
-* EconomyAPI 
+* EconomyAPI _requires LEssentials_
 ```java
 getLApi().getEconomyAPI()
 ```
@@ -44,27 +44,27 @@ getLApi().getEconomyAPI()
 ```java
 getLApi().getVaultEconomy()
 ```
-* MuteAPI 
+* MuteAPI _requires LEssentials_
 ```java
 getLApi().getMuteAPI()
 ```
-* GuildAPI 
+* GuildAPI _requires LEssentials_
 ```java
 getLApi().getGuildAPI()
 ```
-* FriendsAPI 
+* FriendsAPI _requires LEssentials_
 ```java
 getLApi().getFriendsAPI()
 ```
-* EventAPI 
+* EventAPI _requires LEssentials_
 ```java
 getLApi().getEventAPI()
 ```
-* GiftAPI 
+* GiftAPI _requires LEssentials_
 ```java
 getLApi().getGiftAPI()
 ```
-* HoloAPI 
+* HoloAPI _requires LEssentials_
 ```java
 getLApi().getHoloAPI()
 ```
@@ -72,7 +72,7 @@ getLApi().getHoloAPI()
 ```java
 getLApi().getDiscordAPI()
 ```
-* TranslationAPI 
+* TranslationAPI _requires LEssentials_
 ```java
 getLApi().getTranslationAPI()
 ```
